@@ -37,7 +37,7 @@ Security advisories will be published on the [GitHub Security Advisories](https:
 ## Additional Security Resources
 
 - [OWASP Top 10](https://owasp.org/www-project-top-ten/)
-- [Node.js Security Best Practices](https://nodejs.org/en/docs/guides/security/)
+- [Node.js Security Best Practices](https://nodejs.org/en/learn/getting-started/security-best-practices/)
 - [npm Security Guidelines](https://docs.npmjs.com/misc/developers)
 
 ---
