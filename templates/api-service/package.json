@@ -48,7 +48,7 @@
     "joi": "^17.13.9",
     "jsonwebtoken": "^9.0.3",
     "pg": "^8.23.0",
-    "prisma": "^7.9.1",
+    "prisma": "^7.10.1",
     "rate-limit-redis": "^4.3.1",
     "redis": "^4.7.1"
   },
