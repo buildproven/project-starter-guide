@@ -41,7 +41,7 @@
     "next": "^16.4.6",
     "next-auth": "^4.24.15",
     "postcss": "^8.5.26",
-    "prisma": "^7.9.1",
+    "prisma": "^7.10.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "server-only": "^0.0.1",
